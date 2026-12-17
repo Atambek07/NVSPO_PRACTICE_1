@@ -1,7 +1,7 @@
 """Задание 2 (+ задание 4): калькулятор индекса массы тела."""
 import streamlit as st
 
-st.set_page_config(page_title="Калькулятор ИМТ", page_icon="⚖️")
+st.set_page_config(page_title="Калькулятор ИМТ", page_icon=":material/monitor_weight:")
 
 
 def calc_bmi(weight_kg: float, height_cm: float) -> float:
@@ -26,7 +26,8 @@ with st.sidebar:
     digits = st.number_input("Знаков после запятой", 0, 3, 1)
     show_scale = st.checkbox("Показывать шкалу ВОЗ", value=True)
 
-st.title("⚖️ Калькулятор ИМТ")
+st.caption("Практическая работа 1 · Задание 2")
+st.title("Калькулятор индекса массы тела")
 
 col1, col2 = st.columns(2)
 height = col1.number_input("Рост, см", min_value=0.0, max_value=250.0, value=175.0, step=1.0)

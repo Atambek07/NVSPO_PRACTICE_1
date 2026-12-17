@@ -1,7 +1,7 @@
 """Задания 3–4: универсальный конвертер величин."""
 import streamlit as st
 
-st.set_page_config(page_title="Конвертер величин", page_icon="🔁")
+st.set_page_config(page_title="Конвертер величин", page_icon=":material/swap_horiz:")
 
 # Коэффициенты перевода в базовую единицу (метр, килограмм)
 LINEAR = {
@@ -43,7 +43,8 @@ with st.sidebar:
     digits = st.slider("Знаков после запятой", 0, 6, 2)
     mode = st.radio("Отображение", ["Метрика", "Текст"])
 
-st.title("🔁 Конвертер величин")
+st.caption("Практическая работа 1 · Задание 3")
+st.title("Конвертер величин")
 category = st.radio("Категория", ["Температура", "Длина", "Масса"], horizontal=True)
 units = TEMPERATURE if category == "Температура" else list(LINEAR[category])
 

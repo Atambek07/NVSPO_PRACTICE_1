@@ -1,6 +1,7 @@
 """Ход работы, шаги 3–5: текстовые элементы и виджеты ввода (примеры 1 и 2)."""
 import streamlit as st
 
+st.caption("Практическая работа 1 · Знакомство со Streamlit")
 st.title("Моё первое приложение")
 st.header("Заголовок второго уровня")
 st.write("Команда st.write выводит текст, числа, списки и таблицы.")
@@ -16,6 +17,6 @@ lang = st.selectbox("Любимый язык", ["Python", "Java", "C++", "JavaSc
 likes = st.checkbox("Мне нравится Streamlit")
 
 if st.button("Показать"):
-    st.success(f"Привет, {name}! Возраст: {age}, уровень Python: {level}, язык: {lang}")
+    st.success(f"Привет, {name}. Возраст: {age}, уровень Python: {level}, язык: {lang}")
     if likes:
         st.balloons()

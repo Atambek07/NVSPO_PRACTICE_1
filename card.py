@@ -1,8 +1,9 @@
 """Задание 1. Визитка."""
 import streamlit as st
 
-st.set_page_config(page_title="Визитка — Абдисаламов Атамбек", page_icon="👋")
+st.set_page_config(page_title="Визитка — Абдисаламов Атамбек", page_icon=":material/badge:")
 
+st.caption("Практическая работа 1 · Визитка")
 st.title("Абдисаламов Атамбек")
 st.header("Обо мне")
 st.markdown(
